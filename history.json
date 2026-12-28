@@ -1,5 +1,24 @@
 [
   {
+    "id": "52404562238",
+    "runNumber": 371,
+    "tag": "@dailyTests",
+    "ambiente": "QA",
+    "date": "2026-12-28T23:03:32Z",
+    "dateFormatted": "28/12/2026 18:03",
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "status": "passed",
+    "branch": "main",
+    "commit": "dc2d3e786608d09a2136f1ed3f94637313bb3b64",
+    "commitShort": "dc2d3e7",
+    "actor": "MonoSama21",
+    "reportUrl": "https://MonoSama21.github.io/BE-frameworkbase-KarateDSL/reports/371/karate-summary.html",
+    "actionsUrl": "https://github.com/MonoSama21/BE-frameworkbase-KarateDSL/actions/runs/52404562238"
+  },
+  {
     "id": "52160043990",
     "runNumber": 370,
     "tag": "@postLoginRolAuxiliar",
@@ -929,24 +948,5 @@
     "actor": "MonoSama21",
     "reportUrl": "https://MonoSama21.github.io/BE-frameworkbase-KarateDSL/reports/321/karate-summary.html",
     "actionsUrl": "https://github.com/MonoSama21/BE-frameworkbase-KarateDSL/actions/runs/42405521441"
-  },
-  {
-    "id": "42282121230",
-    "runNumber": 320,
-    "tag": "@dailyTests",
-    "ambiente": "QA",
-    "date": "2026-11-06T19:44:00Z",
-    "dateFormatted": "06/11/2026 14:44",
-    "total": 0,
-    "passed": 0,
-    "failed": 0,
-    "skipped": 0,
-    "status": "passed",
-    "branch": "main",
-    "commit": "dc2d3e786608d09a2136f1ed3f94637313bb3b64",
-    "commitShort": "dc2d3e7",
-    "actor": "MonoSama21",
-    "reportUrl": "https://MonoSama21.github.io/BE-frameworkbase-KarateDSL/reports/320/karate-summary.html",
-    "actionsUrl": "https://github.com/MonoSama21/BE-frameworkbase-KarateDSL/actions/runs/42282121230"
   }
 ]
